@@ -5,6 +5,7 @@ Welcome to the mywiki wiki!
 Foo
 Bar
 ***
+![]((https://user-images.githubusercontent.com/60014838/72641995-a41a3700-3980-11ea-81dd-e824db72ef7d.png))
 
 # مقدمه
 
