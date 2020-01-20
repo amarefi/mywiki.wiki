@@ -2,11 +2,11 @@ Welcome to the mywiki wiki!
 <div dir="rtl">
 # سخن آغاز
 
-برای افزودن فولدر newfile را انتخاب کرده و .keepgit را بسازید
+برای افزودن فولدر newfile را انتخاب کرده و .gitkeep را بسازید
 
 نمونه عکس از فولدر مدیا
-![](.//media/image2.png){width="7.3125in" height="3.0416666666666665in"}
-
+![](/media/image2.png){width="7.3125in" height="3.0416666666666665in"}
+خب گویا نمیاد!
 
 Foo
 Bar
