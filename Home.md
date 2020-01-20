@@ -5,8 +5,10 @@ Welcome to the mywiki wiki!
 برای افزودن فولدر newfile را انتخاب کرده و .gitkeep را بسازید
 
 نمونه عکس از فولدر مدیا
-![](/media/image2.png){width="7.3125in" height="3.0416666666666665in"}
+![](.//media/image2.png){width="7.3125in" height="3.0416666666666665in"}
 خب گویا نمیاد!
+پس آدرس گیتهاب عکس را می دهیم
+![](https://github.com/amarefi/mywiki/media/image2.png){width="7.3125in" height="3.0416666666666665in"}
 
 Foo
 Bar
