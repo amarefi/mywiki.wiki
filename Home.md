@@ -10,6 +10,8 @@ Welcome to the mywiki wiki!
 پس آدرس گیتهاب عکس را می دهیم
 ![](https://github.com/amarefi/mywiki/tree/master/media/image2.png){width="7.3125in" height="3.0416666666666665in"}
 
+![](https://github.com/amarefi/mywiki/blob/master/media/image3.png){width="7.3125in" height="3.0416666666666665in"}
+
 Foo
 Bar
 ***
